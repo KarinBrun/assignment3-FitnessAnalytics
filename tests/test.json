@@ -1,0 +1,10 @@
+{
+  "user": "Alex",
+  "metrics": [
+    {
+      "date": "2024-01-01",
+      "type": "sleep",
+      "duration": "7.5"
+    }
+  ]
+}
